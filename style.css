@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caprasimo&display=swap');
+
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+    font-family: 'Bree Serif', serif;
+    background: #a58ad4; /* lilás */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    display: flex;
+    width: 1000px;
+    background: #fff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.form-image {
+    flex: 1;
+    background: #f4ecd8; /* bege */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.form-image img {
+    width: 100%;
+    max-width: 400px; /* mantém grande */
+}
+
+.form {
+    flex: 1.2;
+    padding: 40px;
+    position: relative;
+}
+
+.login-button {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+
+.login-button button {
+    background: purple;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 16px;
+    cursor: pointer;
+}
+
+.input-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.input-box {
+    flex: 1 1 45%; /* dois por linha */
+    display: flex;
+    flex-direction: column;
+}
+
+.input-box input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.continue-button button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 12px;
+    background: purple;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .container .image {
+    order: -1;
+    padding: 20px;
+  }
+
+  .container .form {
+    padding: 20px;
+  }
+}

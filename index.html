@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="x-ua-compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Caprasimo&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Formulário de cadastro</title>
+</head>
+<body>
+    <!-- Container geral -->
+    <div class="container">
+
+        <!-- Imagem -->
+        <div class="form-image">
+            <img src="img/undraw_browsing_z5g5.png" alt="Ilustração de cadastro">
+        </div>
+
+        <!-- Formulário -->
+        <div class="form">
+            <form action="#" method="post">
+                <div class="form-header">
+                    <div class="title">
+                        <h1>Cadastre-se</h1>
+                    </div>
+                    <div class="login-button">
+                        <a href="#"><button type="button">Entrar</button></a>
+                    </div>
+                </div>
+
+                <!-- Campos do formulário -->
+                <div class="input-group">
+                    <div class="input-box">
+                        <label for="firstname">Nome</label>
+                        <input id="firstname" type="text" name="firstname" placeholder="Digite seu nome" required>
+                    </div>
+                    <div class="input-box">
+                        <label for="lastname">Sobrenome</label>
+                        <input id="lastname" type="text" name="lastname" placeholder="Digite seu sobrenome" required>
+                    </div>
+                    <div class="input-box">
+                        <label for="email">Email</label>
+                        <input id="email" type="email" name="email" placeholder="Digite seu email" required>
+                    </div>
+                    <div class="input-box">
+                        <label for="celular">Celular</label>
+                        <input id="celular" type="tel" name="celular" placeholder="(xx) xxxxx-xxxx" required>
+                    </div>
+                    <div class="input-box">
+                        <label for="senha">Senha</label>
+                        <input id="senha" type="password" name="senha" placeholder="Digite sua senha" required>
+                    </div>
+                </div>
+
+                <!-- Gêneros -->
+                <div class="gender-inputs">
+                    <div class="gender-title">
+                        <h6>Gênero</h6>
+                    </div>
+                    <div class="gender-input">
+                        <input type="radio" id="male" name="gender" value="masculino">
+                        <label for="male">Masculino</label>
+                    </div>
+                    <div class="gender-input">
+                        <input type="radio" id="female" name="gender" value="feminino">
+                        <label for="female">Feminino</label>
+                    </div>
+                    <div class="gender-input">
+                        <input type="radio" id="others" name="gender" value="outros">
+                        <label for="others">Outros</label>
+                    </div>
+                    <div class="gender-input">
+                        <input type="radio" id="none" name="gender" value="prefiro não dizer">
+                        <label for="none">Prefiro não dizer</label>
+                    </div>
+                </div>
+
+                <!-- Botão continuar -->
+                <div class="continue-button">
+                    <button type="submit">Continuar</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
